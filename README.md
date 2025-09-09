@@ -1,3 +1,3 @@
 # ApanaLearn
 <br>
-Narendra 
+Author Narendra Seth 
